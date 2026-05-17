@@ -1,0 +1,8 @@
+apiVersion: v1
+data:
+  foo: bar
+kind: ConfigMap
+metadata:
+  name: pwn-config-798k5k7g9f
+Okay, we got this far. Let's continue...
+{"ok":true,"id":"191c89f6-86ef-47b2-a3f7-ac260335a86b","receivedAt":"2026-05-17T23:35:03.325Z"}
